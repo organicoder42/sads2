@@ -1,0 +1,221 @@
+{
+  "terms": [
+    {
+      "term": "AlphaFold",
+      "category": "AI Tools",
+      "definition": "An artificial intelligence system developed by DeepMind that predicts 3D protein structures from amino acid sequences with unprecedented accuracy. AlphaFold 2 achieved a breakthrough in 2020 by essentially solving the 50-year-old protein folding problem.",
+      "relatedArticles": ["alphafold-revolution", "demis-hassabis-vision"],
+      "relatedTerms": ["Protein Folding", "DeepMind", "CASP"]
+    },
+    {
+      "term": "Protein Folding",
+      "category": "Biology",
+      "definition": "The physical process by which a linear chain of amino acids assumes its functional three-dimensional structure. Understanding how proteins fold is crucial because their structure determines their function, and misfolded proteins can cause diseases.",
+      "relatedArticles": ["alphafold-revolution", "protein-language-models"],
+      "relatedTerms": ["AlphaFold", "Amino Acid", "Levinthal's Paradox"]
+    },
+    {
+      "term": "CASP (Critical Assessment of protein Structure Prediction)",
+      "category": "Benchmarks",
+      "definition": "A biennial competition that evaluates the state of the art in protein structure prediction. Participants predict structures of proteins whose experimental structures are known but not yet published. AlphaFold 2's dominant performance at CASP14 in 2020 marked a watershed moment in structural biology.",
+      "relatedArticles": ["alphafold-revolution"],
+      "relatedTerms": ["AlphaFold", "Protein Folding"]
+    },
+    {
+      "term": "Isomorphic Labs",
+      "category": "Companies",
+      "definition": "An AI-first drug discovery company founded by Demis Hassabis in 2021 as an Alphabet subsidiary. Isomorphic applies AI techniques (building on AlphaFold's success) to accelerate pharmaceutical development, with major partnerships with Eli Lilly and Novartis.",
+      "relatedArticles": ["isomorphic-labs-deep-dive", "demis-hassabis-vision"],
+      "relatedTerms": ["AlphaFold", "DeepMind", "Drug Discovery"]
+    },
+    {
+      "term": "DeepMind",
+      "category": "Companies",
+      "definition": "An artificial intelligence research lab founded in 2010 and acquired by Google in 2014. Known for AlphaGo (defeated world Go champion), AlphaZero (mastered multiple games), and AlphaFold (solved protein folding). Led by Demis Hassabis, Koray Kavukcuoglu, and Shane Legg.",
+      "relatedArticles": ["demis-hassabis-vision", "alphafold-revolution"],
+      "relatedTerms": ["AlphaFold", "Isomorphic Labs", "Demis Hassabis"]
+    },
+    {
+      "term": "Drug Discovery",
+      "category": "Process",
+      "definition": "The process of identifying new candidate medications, typically involving target identification, hit discovery, lead optimization, and preclinical/clinical testing. Traditional discovery takes 10-15 years and costs billions; AI aims to dramatically reduce both time and cost.",
+      "relatedArticles": ["ai-drug-discovery", "isomorphic-labs-deep-dive", "generative-models-molecules"],
+      "relatedTerms": ["Hit-to-Lead", "ADMET", "High-Throughput Screening"]
+    },
+    {
+      "term": "Generative Models",
+      "category": "AI Methods",
+      "definition": "Machine learning models that can create new data similar to their training data. In drug discovery, generative models design novel molecules with desired properties. Key architectures include VAEs (Variational Autoencoders), GANs (Generative Adversarial Networks), and diffusion models.",
+      "relatedArticles": ["generative-models-molecules"],
+      "relatedTerms": ["VAE", "GAN", "Diffusion Models", "Molecular Generation"]
+    },
+    {
+      "term": "ADMET",
+      "category": "Drug Properties",
+      "definition": "Acronym for Absorption, Distribution, Metabolism, Excretion, and Toxicity—critical properties that determine whether a drug candidate will be safe and effective in humans. AI models can now predict ADMET properties from molecular structure, reducing costly late-stage failures.",
+      "relatedArticles": ["ai-drug-discovery", "computational-chemistry-ml"],
+      "relatedTerms": ["Drug Discovery", "Pharmacokinetics"]
+    },
+    {
+      "term": "Protein Language Models",
+      "category": "AI Methods",
+      "definition": "Transformer-based neural networks trained on millions of protein sequences to learn patterns in biology's 'language'. Models like ESM (Evolutionary Scale Modeling) can predict structure, function, and evolutionary relationships from sequence alone, without requiring multiple sequence alignments.",
+      "relatedArticles": ["protein-language-models"],
+      "relatedTerms": ["ESM", "Transformer", "ProtGPT"]
+    },
+    {
+      "term": "ESM (Evolutionary Scale Modeling)",
+      "category": "AI Tools",
+      "definition": "A family of protein language models developed by Meta AI (formerly Facebook AI Research). ESM-2, the latest version, was trained on 65 million protein sequences and can predict structure (via ESMFold) and various protein properties with remarkable accuracy.",
+      "relatedArticles": ["protein-language-models"],
+      "relatedTerms": ["Protein Language Models", "ESMFold", "AlphaFold"]
+    },
+    {
+      "term": "Molecular Dynamics",
+      "category": "Computational Methods",
+      "definition": "A computer simulation method that models the movement of atoms and molecules over time according to physical laws. Used to understand protein flexibility, ligand binding, and other dynamic processes. Machine learning is now accelerating MD simulations by orders of magnitude.",
+      "relatedArticles": ["computational-chemistry-ml"],
+      "relatedTerms": ["Computational Chemistry", "Force Field", "Neural Network Potentials"]
+    },
+    {
+      "term": "Density Functional Theory (DFT)",
+      "category": "Computational Methods",
+      "definition": "A quantum mechanical method for calculating the electronic structure of molecules and materials. DFT is accurate but computationally expensive, scaling poorly with system size. Machine learning methods aim to approximate DFT accuracy at a fraction of the cost.",
+      "relatedArticles": ["computational-chemistry-ml"],
+      "relatedTerms": ["Quantum Chemistry", "Neural Network Potentials"]
+    },
+    {
+      "term": "Graph Neural Networks (GNNs)",
+      "category": "AI Methods",
+      "definition": "Neural networks designed to operate on graph-structured data, where nodes represent entities and edges represent relationships. In chemistry and biology, GNNs represent molecules as graphs (atoms as nodes, bonds as edges) and have achieved state-of-the-art performance in property prediction and generation.",
+      "relatedArticles": ["computational-chemistry-ml", "generative-models-molecules"],
+      "relatedTerms": ["Message Passing", "Molecular Representation"]
+    },
+    {
+      "term": "Antibody",
+      "category": "Biology",
+      "definition": "Y-shaped proteins produced by the immune system that recognize and bind to specific molecular targets (antigens) with high specificity. As therapeutics, antibodies are highly successful drugs for cancer, autoimmune diseases, and infections. AI is revolutionizing antibody discovery and design.",
+      "relatedArticles": ["antibody-design-ai"],
+      "relatedTerms": ["Antigen", "Biologic", "Therapeutic Protein"]
+    },
+    {
+      "term": "High-Throughput Screening (HTS)",
+      "category": "Experimental Methods",
+      "definition": "An automated experimental approach that rapidly tests thousands to millions of compounds for biological activity. Combined with AI and robotics in self-driving labs, HTS can systematically explore vast chemical or biological space.",
+      "relatedArticles": ["future-lab-automation", "ai-drug-discovery"],
+      "relatedTerms": ["Self-Driving Lab", "Lab Automation", "Drug Discovery"]
+    },
+    {
+      "term": "Self-Driving Lab",
+      "category": "Infrastructure",
+      "definition": "An autonomous laboratory system that combines robotic automation with AI to design, execute, and analyze experiments with minimal human intervention. These closed-loop systems can run 24/7, systematically exploring experimental space and learning from results in real-time.",
+      "relatedArticles": ["future-lab-automation"],
+      "relatedTerms": ["Lab Automation", "Active Learning", "Bayesian Optimization"]
+    },
+    {
+      "term": "Active Learning",
+      "category": "AI Methods",
+      "definition": "A machine learning approach where the algorithm actively chooses which data points (experiments) to query next, typically selecting those that would be most informative. In scientific discovery, active learning dramatically reduces the number of experiments needed to find optimal solutions.",
+      "relatedArticles": ["future-lab-automation", "computational-chemistry-ml"],
+      "relatedTerms": ["Bayesian Optimization", "Self-Driving Lab"]
+    },
+    {
+      "term": "Bayesian Optimization",
+      "category": "AI Methods",
+      "definition": "A sequential optimization strategy for expensive black-box functions. It builds a probabilistic model of the objective function and uses this to decide where to sample next, balancing exploration (trying new regions) and exploitation (refining known good regions). Widely used in self-driving labs for experiment design.",
+      "relatedArticles": ["future-lab-automation"],
+      "relatedTerms": ["Active Learning", "Gaussian Process"]
+    },
+    {
+      "term": "Diffusion Models",
+      "category": "AI Methods",
+      "definition": "A class of generative models that create data by learning to reverse a gradual noising process. Starting from random noise, they iteratively denoise to generate samples. Recently achieved state-of-the-art results in molecule generation and protein structure prediction (AlphaFold 3).",
+      "relatedArticles": ["generative-models-molecules"],
+      "relatedTerms": ["Generative Models", "Molecular Generation"]
+    },
+    {
+      "term": "Transfer Learning",
+      "category": "AI Methods",
+      "definition": "Leveraging knowledge learned from one task to improve performance on a related but different task. In computational biology, models pre-trained on large datasets (e.g., all known protein sequences) can be fine-tuned for specific tasks with limited data, dramatically improving data efficiency.",
+      "relatedArticles": ["protein-language-models"],
+      "relatedTerms": ["Pre-training", "Fine-tuning", "Foundation Models"]
+    },
+    {
+      "term": "Levinthal's Paradox",
+      "category": "Biology",
+      "definition": "The observation that while there are an astronomical number of possible protein conformations, proteins fold to their native structure in seconds to minutes. This paradox, proposed by Cyrus Levinthal in 1969, highlighted that proteins must follow specific folding pathways rather than randomly searching conformational space.",
+      "relatedArticles": ["alphafold-revolution"],
+      "relatedTerms": ["Protein Folding", "Conformational Space"]
+    },
+    {
+      "term": "Binding Affinity",
+      "category": "Chemistry",
+      "definition": "The strength of interaction between two molecules, typically a drug and its target protein, measured as a dissociation constant (Kd) or inhibition constant (Ki). Stronger binding (lower Kd) generally means a more potent drug, though other factors like selectivity and pharmacokinetics also matter.",
+      "relatedArticles": ["ai-drug-discovery", "antibody-design-ai"],
+      "relatedTerms": ["Drug Discovery", "Kd", "Ligand"]
+    },
+    {
+      "term": "Synthetic Accessibility",
+      "category": "Chemistry",
+      "definition": "A measure of how difficult it is to synthesize a molecule in the laboratory. AI-designed molecules may look perfect computationally but be impossible or prohibitively expensive to make. Modern generative models increasingly incorporate synthetic accessibility constraints.",
+      "relatedArticles": ["generative-models-molecules"],
+      "relatedTerms": ["Retrosynthesis", "Drug Design"]
+    },
+    {
+      "term": "Retrosynthesis",
+      "category": "Chemistry",
+      "definition": "The process of planning how to synthesize a target molecule by working backward from the desired product to available starting materials. AI systems can now suggest synthetic routes, sometimes discovering novel pathways that human chemists wouldn't consider.",
+      "relatedArticles": ["generative-models-molecules"],
+      "relatedTerms": ["Synthetic Accessibility", "Chemical Synthesis"]
+    },
+    {
+      "term": "Neural Network Potentials",
+      "category": "AI Methods",
+      "definition": "Machine learning models that approximate quantum mechanical potential energy surfaces, enabling molecular dynamics simulations at near-quantum accuracy but classical speed. Examples include SchNet, PhysNet, and ANI models.",
+      "relatedArticles": ["computational-chemistry-ml"],
+      "relatedTerms": ["Molecular Dynamics", "DFT", "Quantum Chemistry"]
+    },
+    {
+      "term": "Complementarity-Determining Regions (CDRs)",
+      "category": "Biology",
+      "definition": "The variable regions of antibody molecules that directly contact and bind to antigens, determining antibody specificity. CDRs are the primary target for engineering when designing therapeutic antibodies. There are typically six CDRs per antibody binding site.",
+      "relatedArticles": ["antibody-design-ai"],
+      "relatedTerms": ["Antibody", "Antigen", "Paratope"]
+    },
+    {
+      "term": "Dual-Use Research",
+      "category": "Ethics",
+      "definition": "Research that could be used for beneficial purposes but also potentially misused for harmful applications. In AI for science, the same tools that design medicines could design toxins or bioweapons, raising significant ethical and governance challenges.",
+      "relatedArticles": ["ethics-ai-science"],
+      "relatedTerms": ["Biosecurity", "Ethics", "Governance"]
+    },
+    {
+      "term": "Demis Hassabis",
+      "category": "People",
+      "definition": "Co-founder and CEO of DeepMind and founder of Isomorphic Labs. A neuroscientist, AI researcher, and former chess master, Hassabis has led development of AlphaGo, AlphaZero, and AlphaFold. His vision is using AI to accelerate scientific discovery across fields.",
+      "relatedArticles": ["demis-hassabis-vision", "isomorphic-labs-deep-dive"],
+      "relatedTerms": ["DeepMind", "Isomorphic Labs", "AlphaFold"]
+    },
+    {
+      "term": "Closed-Loop Discovery",
+      "category": "Process",
+      "definition": "An automated research paradigm where AI designs experiments, robots execute them, results are analyzed automatically, and AI updates its models and proposes the next experiments—forming a continuous learning cycle. Central to self-driving laboratories.",
+      "relatedArticles": ["future-lab-automation"],
+      "relatedTerms": ["Self-Driving Lab", "Active Learning", "Lab Automation"]
+    },
+    {
+      "term": "Embeddings",
+      "category": "AI Methods",
+      "definition": "Dense vector representations of data (like molecules or proteins) learned by neural networks. Similar entities have similar embeddings, enabling comparison, clustering, and downstream prediction tasks. Protein language models learn rich embeddings capturing evolutionary and structural information.",
+      "relatedArticles": ["protein-language-models"],
+      "relatedTerms": ["Representation Learning", "Latent Space"]
+    },
+    {
+      "term": "In Silico",
+      "category": "Terminology",
+      "definition": "Latin for 'in silicon', referring to computational experiments performed on computers, in contrast to in vitro (in glassware/test tubes) or in vivo (in living organisms). AI enables increasingly sophisticated in silico screening and validation before expensive physical experiments.",
+      "relatedArticles": ["ai-drug-discovery", "computational-chemistry-ml"],
+      "relatedTerms": ["Computational", "Virtual Screening"]
+    }
+  ]
+}
