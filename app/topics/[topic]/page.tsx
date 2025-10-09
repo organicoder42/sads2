@@ -78,7 +78,7 @@ export default function TopicPage({ params }: { params: { topic: string } }) {
     <div className="container mx-auto px-4 py-12">
       <div className="mb-12">
         <div className="mb-6 flex items-center gap-4">
-          <Icon className="h-12 w-12 text-science-600 dark:text-science-400" />
+          <Icon className="h-12 w-12 text-slate-600 dark:text-slate-400" />
           <div>
             <h1 className="text-4xl font-bold">{title}</h1>
             <p className="mt-2 text-lg text-gray-600 dark:text-gray-400">

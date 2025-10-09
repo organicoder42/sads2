@@ -47,7 +47,7 @@ export default function TopicsPage() {
             <Link key={category} href={`/topics/${category.toLowerCase().replace(/\s+/g, '-')}`}>
               <Card className="group h-full transition-all hover:shadow-lg">
                 <CardHeader>
-                  <Icon className="mb-4 h-12 w-12 text-science-600 transition-transform group-hover:scale-110 dark:text-science-400" />
+                  <Icon className="mb-4 h-12 w-12 text-slate-600 transition-transform group-hover:scale-110 dark:text-slate-400" />
                   <CardTitle className="flex items-center justify-between">
                     {category}
                     <Badge variant="outline">{articles.length}</Badge>

@@ -28,15 +28,15 @@ export default function NotFound() {
       <div className="mt-12">
         <h2 className="mb-4 text-xl font-semibold">Popular Pages:</h2>
         <div className="flex flex-wrap justify-center gap-2">
-          <Link href="/topics" className="text-science-600 hover:underline dark:text-science-400">
+          <Link href="/topics" className="text-slate-600 hover:underline dark:text-slate-400">
             Topics
           </Link>
           <span className="text-gray-400">•</span>
-          <Link href="/glossary" className="text-science-600 hover:underline dark:text-science-400">
+          <Link href="/glossary" className="text-slate-600 hover:underline dark:text-slate-400">
             Glossary
           </Link>
           <span className="text-gray-400">•</span>
-          <Link href="/about" className="text-science-600 hover:underline dark:text-science-400">
+          <Link href="/about" className="text-slate-600 hover:underline dark:text-slate-400">
             About
           </Link>
         </div>

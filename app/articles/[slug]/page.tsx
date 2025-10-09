@@ -68,7 +68,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
           <article className="max-w-4xl">
             <header className="mb-8">
               <div className="mb-4 flex flex-wrap gap-2">
-                <Badge className="bg-science-100 text-science-800 dark:bg-science-900 dark:text-science-200">
+                <Badge className="bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-200">
                   {article.category}
                 </Badge>
                 {article.tags.slice(0, 3).map((tag) => (
@@ -98,7 +98,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
 
             <Separator className="my-8" />
 
-            <div className="prose prose-lg prose-gray max-w-none dark:prose-invert prose-headings:font-bold prose-headings:tracking-tight prose-a:text-science-600 prose-a:no-underline hover:prose-a:underline dark:prose-a:text-science-400 prose-code:rounded prose-code:bg-gray-100 prose-code:px-1 prose-code:py-0.5 prose-code:before:content-[''] prose-code:after:content-[''] dark:prose-code:bg-gray-800">
+            <div className="prose prose-lg prose-gray max-w-none dark:prose-invert prose-headings:font-bold prose-headings:tracking-tight prose-a:text-slate-600 prose-a:no-underline hover:prose-a:underline dark:prose-a:text-slate-400 prose-code:rounded prose-code:bg-gray-100 prose-code:px-1 prose-code:py-0.5 prose-code:before:content-[''] prose-code:after:content-[''] dark:prose-code:bg-gray-800">
               <MDXRemote
                 source={article.content}
                 options={{

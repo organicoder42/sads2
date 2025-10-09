@@ -10,10 +10,10 @@
     --card-foreground: 222.2 84% 4.9%;
     --popover: 0 0% 100%;
     --popover-foreground: 222.2 84% 4.9%;
-    --primary: 199 89% 48%;
+    --primary: 215 25% 27%;
     --primary-foreground: 210 40% 98%;
-    --secondary: 271 91% 65%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 0 0% 32%;
+    --secondary-foreground: 210 40% 98%;
     --muted: 210 40% 96.1%;
     --muted-foreground: 215.4 16.3% 46.9%;
     --accent: 210 40% 96.1%;
@@ -22,7 +22,7 @@
     --destructive-foreground: 210 40% 98%;
     --border: 214.3 31.8% 91.4%;
     --input: 214.3 31.8% 91.4%;
-    --ring: 199 89% 48%;
+    --ring: 215 25% 27%;
     --radius: 0.5rem;
   }
 
@@ -33,9 +33,9 @@
     --card-foreground: 210 40% 98%;
     --popover: 222.2 84% 4.9%;
     --popover-foreground: 210 40% 98%;
-    --primary: 199 89% 48%;
+    --primary: 215 25% 27%;
     --primary-foreground: 210 40% 98%;
-    --secondary: 271 91% 65%;
+    --secondary: 0 0% 32%;
     --secondary-foreground: 210 40% 98%;
     --muted: 217.2 32.6% 17.5%;
     --muted-foreground: 215 20.2% 65.1%;
@@ -45,7 +45,7 @@
     --destructive-foreground: 210 40% 98%;
     --border: 217.2 32.6% 17.5%;
     --input: 217.2 32.6% 17.5%;
-    --ring: 199 89% 48%;
+    --ring: 215 25% 27%;
   }
 }
 
@@ -60,10 +60,10 @@
 
 @layer utilities {
   .gradient-bg {
-    background: linear-gradient(135deg, #0284c7 0%, #9333ea 100%);
+    background: linear-gradient(135deg, #475569 0%, #525252 100%);
   }
 
   .gradient-text {
-    @apply bg-gradient-to-r from-science-600 to-tech-600 bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-slate-600 to-neutral-600 bg-clip-text text-transparent;
   }
 }

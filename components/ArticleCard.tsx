@@ -29,15 +29,15 @@ export function ArticleCard({
         <CardHeader>
           <div className="mb-2 flex items-center gap-2">
             {featured && (
-              <Badge variant="secondary" className="bg-tech-100 text-tech-800 dark:bg-tech-900 dark:text-tech-200">
+              <Badge variant="secondary" className="bg-neutral-100 text-neutral-800 dark:bg-neutral-900 dark:text-neutral-200">
                 Featured
               </Badge>
             )}
-            <Badge className="bg-science-100 text-science-800 dark:bg-science-900 dark:text-science-200">
+            <Badge className="bg-slate-100 text-slate-800 dark:bg-slate-900 dark:text-slate-200">
               {category}
             </Badge>
           </div>
-          <h3 className="text-xl font-bold transition-colors group-hover:text-science-600 dark:group-hover:text-science-400">
+          <h3 className="text-xl font-bold transition-colors group-hover:text-slate-600 dark:group-hover:text-slate-400">
             {title}
           </h3>
         </CardHeader>

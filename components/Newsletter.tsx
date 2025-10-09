@@ -18,7 +18,7 @@ export default function Newsletter() {
   return (
     <section className="py-16">
       <div className="container mx-auto px-4">
-        <Card className="bg-gradient-to-br from-science-600 to-tech-600 text-white">
+        <Card className="bg-gradient-to-br from-slate-700 to-slate-800 text-white">
           <CardContent className="p-8 md:p-12">
             <div className="mx-auto max-w-2xl text-center">
               <h2 className="mb-4 text-3xl font-bold">Stay Updated</h2>
@@ -35,7 +35,7 @@ export default function Newsletter() {
                   required
                   className="flex-1 bg-white text-gray-900"
                 />
-                <Button type="submit" size="lg" className="bg-white text-science-900 hover:bg-gray-100">
+                <Button type="submit" size="lg" className="bg-white text-slate-900 hover:bg-gray-100">
                   Subscribe
                 </Button>
               </form>

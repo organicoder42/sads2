@@ -17,25 +17,25 @@ export default function Footer() {
           <div>
             <h4 className="mb-4 font-semibold">Quick Links</h4>
             <ul className="space-y-2 text-sm">
-              <li><Link href="/articles" className="text-gray-600 hover:text-science-600 dark:text-gray-400">Articles</Link></li>
-              <li><Link href="/topics" className="text-gray-600 hover:text-science-600 dark:text-gray-400">Topics</Link></li>
-              <li><Link href="/glossary" className="text-gray-600 hover:text-science-600 dark:text-gray-400">Glossary</Link></li>
-              <li><Link href="/about" className="text-gray-600 hover:text-science-600 dark:text-gray-400">About</Link></li>
+              <li><Link href="/articles" className="text-gray-600 hover:text-slate-600 dark:text-gray-400">Articles</Link></li>
+              <li><Link href="/topics" className="text-gray-600 hover:text-slate-600 dark:text-gray-400">Topics</Link></li>
+              <li><Link href="/glossary" className="text-gray-600 hover:text-slate-600 dark:text-gray-400">Glossary</Link></li>
+              <li><Link href="/about" className="text-gray-600 hover:text-slate-600 dark:text-gray-400">About</Link></li>
             </ul>
           </div>
           <div>
             <h4 className="mb-4 font-semibold">Connect</h4>
             <div className="flex gap-4">
-              <a href="#" className="text-gray-600 hover:text-science-600 dark:text-gray-400" aria-label="Twitter">
+              <a href="#" className="text-gray-600 hover:text-slate-600 dark:text-gray-400" aria-label="Twitter">
                 <Twitter className="h-5 w-5" />
               </a>
-              <a href="#" className="text-gray-600 hover:text-science-600 dark:text-gray-400" aria-label="LinkedIn">
+              <a href="#" className="text-gray-600 hover:text-slate-600 dark:text-gray-400" aria-label="LinkedIn">
                 <Linkedin className="h-5 w-5" />
               </a>
-              <a href="#" className="text-gray-600 hover:text-science-600 dark:text-gray-400" aria-label="GitHub">
+              <a href="#" className="text-gray-600 hover:text-slate-600 dark:text-gray-400" aria-label="GitHub">
                 <Github className="h-5 w-5" />
               </a>
-              <a href="/feed.xml" className="text-gray-600 hover:text-science-600 dark:text-gray-400" aria-label="RSS Feed">
+              <a href="/feed.xml" className="text-gray-600 hover:text-slate-600 dark:text-gray-400" aria-label="RSS Feed">
                 <Rss className="h-5 w-5" />
               </a>
             </div>

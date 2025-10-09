@@ -18,7 +18,7 @@ export default function Hero() {
   ]
 
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-science-600 via-tech-600 to-science-900 py-20 text-white md:py-32">
+    <section className="relative overflow-hidden bg-gradient-to-br from-slate-800 via-slate-700 to-neutral-900 py-20 text-white md:py-32">
       <div className="absolute inset-0 bg-grid-white/[0.05] bg-[size:20px_20px]" />
       <div className="container relative mx-auto px-4">
         <div className="max-w-3xl">
@@ -35,7 +35,7 @@ export default function Hero() {
           </p>
           <div className="mb-12 flex flex-wrap gap-4">
             <Link href="/articles">
-              <Button size="lg" className="bg-white text-science-900 hover:bg-gray-100">
+              <Button size="lg" className="bg-white text-slate-900 hover:bg-gray-100">
                 Explore Articles
               </Button>
             </Link>

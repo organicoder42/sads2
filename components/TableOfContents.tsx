@@ -63,7 +63,7 @@ export default function TableOfContents() {
                   href={`#${heading.id}`}
                   className={`block py-1 transition-colors hover:text-science-600 dark:hover:text-science-400 ${
                     activeId === heading.id
-                      ? 'font-semibold text-science-600 dark:text-science-400'
+                      ? 'font-semibold text-slate-600 dark:text-slate-400'
                       : 'text-gray-600 dark:text-gray-400'
                   }`}
                   onClick={(e) => {

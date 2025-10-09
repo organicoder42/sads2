@@ -104,7 +104,7 @@ export default function GlossaryPage() {
             <a
               key={letter}
               href={`#${letter}`}
-              className="rounded-lg bg-science-100 px-3 py-1 text-sm font-semibold text-science-800 transition-colors hover:bg-science-200 dark:bg-science-900 dark:text-science-200 dark:hover:bg-science-800"
+              className="rounded-lg bg-slate-100 px-3 py-1 text-sm font-semibold text-slate-800 transition-colors hover:bg-slate-200 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
             >
               {letter}
             </a>
@@ -119,7 +119,7 @@ export default function GlossaryPage() {
           .sort()
           .map((letter) => (
             <div key={letter} id={letter}>
-              <h2 className="mb-4 text-2xl font-bold text-science-600 dark:text-science-400">
+              <h2 className="mb-4 text-2xl font-bold text-slate-600 dark:text-slate-400">
                 {letter}
               </h2>
               <div className="space-y-4">
