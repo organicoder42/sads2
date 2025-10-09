@@ -68,7 +68,7 @@ export default function AboutPage() {
               <Users className="mb-4 h-10 w-10 text-tech-600 dark:text-tech-400" />
               <h3 className="mb-2 text-xl font-bold">For Everyone</h3>
               <p className="text-gray-600 dark:text-gray-400">
-                Whether you're a researcher, student, or curious mind, our goal is to make
+                Whether you&apos;re a researcher, student, or curious mind, our goal is to make
                 cutting-edge AI science accessible and engaging.
               </p>
             </CardContent>
@@ -93,7 +93,7 @@ export default function AboutPage() {
             <strong>AI Tools:</strong> The frameworks, models, and platforms enabling scientific AI
           </li>
           <li>
-            <strong>Future Science:</strong> Emerging technologies and what's next on the horizon
+            <strong>Future Science:</strong> Emerging technologies and what&apos;s next on the horizon
           </li>
           <li>
             <strong>Pioneers:</strong> The visionaries and organizations leading the AI science revolution
@@ -106,7 +106,7 @@ export default function AboutPage() {
         <p>
           This project is inspired by the groundbreaking work of Demis Hassabis and DeepMind,
           particularly their achievements with AlphaFold, which solved the 50-year-old protein
-          folding problem. Isomorphic Labs' mission to reimagine drug discovery through AI
+          folding problem. Isomorphic Labs&apos; mission to reimagine drug discovery through AI
           demonstrates the tremendous potential of applying AI to fundamental scientific challenges.
         </p>
 
