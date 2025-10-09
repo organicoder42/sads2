@@ -10,6 +10,10 @@ import remarkGfm from 'remark-gfm'
 import rehypeSlug from 'rehype-slug'
 import rehypeAutolinkHeadings from 'rehype-autolink-headings'
 import rehypePrettyCode from 'rehype-pretty-code'
+import ReadingProgress from '@/components/ReadingProgress'
+import ShareButtons from '@/components/ShareButtons'
+import TableOfContents from '@/components/TableOfContents'
+import RelatedArticles from '@/components/RelatedArticles'
 
 export async function generateStaticParams() {
   const articles = getAllArticles()
@@ -50,68 +54,83 @@ export async function generateMetadata({ params }: { params: { slug: string } })
 
 export default function ArticlePage({ params }: { params: { slug: string } }) {
   const article = getArticleBySlug(params.slug)
+  const allArticles = getAllArticles()
 
   if (!article) {
     notFound()
   }
 
   return (
-    <article className="container mx-auto max-w-4xl px-4 py-12">
-      <header className="mb-8">
-        <div className="mb-4 flex flex-wrap gap-2">
-          <Badge className="bg-science-100 text-science-800 dark:bg-science-900 dark:text-science-200">
-            {article.category}
-          </Badge>
-          {article.tags.slice(0, 3).map((tag) => (
-            <Badge key={tag} variant="outline">
-              {tag}
-            </Badge>
-          ))}
-        </div>
-        <h1 className="mb-6 text-4xl font-bold leading-tight md:text-5xl">{article.title}</h1>
-        <p className="mb-6 text-xl text-gray-600 dark:text-gray-400">{article.description}</p>
-        <div className="flex flex-wrap items-center gap-4 text-sm text-gray-600 dark:text-gray-400">
-          <span className="flex items-center gap-2">
-            <Calendar className="h-4 w-4" />
-            {format(new Date(article.date), 'MMMM d, yyyy')}
-          </span>
-          <span className="flex items-center gap-2">
-            <Clock className="h-4 w-4" />
-            {article.readingTime}
-          </span>
-          <span className="flex items-center gap-2">
-            <User className="h-4 w-4" />
-            {article.author}
-          </span>
-        </div>
-      </header>
+    <>
+      <ReadingProgress />
+      <div className="container mx-auto px-4 py-12">
+        <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[1fr_250px]">
+          <article className="max-w-4xl">
+            <header className="mb-8">
+              <div className="mb-4 flex flex-wrap gap-2">
+                <Badge className="bg-science-100 text-science-800 dark:bg-science-900 dark:text-science-200">
+                  {article.category}
+                </Badge>
+                {article.tags.slice(0, 3).map((tag) => (
+                  <Badge key={tag} variant="outline">
+                    {tag}
+                  </Badge>
+                ))}
+              </div>
+              <h1 className="mb-6 text-4xl font-bold leading-tight md:text-5xl">{article.title}</h1>
+              <p className="mb-6 text-xl text-gray-600 dark:text-gray-400">{article.description}</p>
+              <div className="mb-6 flex flex-wrap items-center gap-4 text-sm text-gray-600 dark:text-gray-400">
+                <span className="flex items-center gap-2">
+                  <Calendar className="h-4 w-4" />
+                  {format(new Date(article.date), 'MMMM d, yyyy')}
+                </span>
+                <span className="flex items-center gap-2">
+                  <Clock className="h-4 w-4" />
+                  {article.readingTime}
+                </span>
+                <span className="flex items-center gap-2">
+                  <User className="h-4 w-4" />
+                  {article.author}
+                </span>
+              </div>
+              <ShareButtons title={article.title} />
+            </header>
 
-      <Separator className="my-8" />
+            <Separator className="my-8" />
 
-      <div className="prose prose-lg prose-gray max-w-none dark:prose-invert prose-headings:font-bold prose-headings:tracking-tight prose-a:text-science-600 prose-a:no-underline hover:prose-a:underline dark:prose-a:text-science-400 prose-code:rounded prose-code:bg-gray-100 prose-code:px-1 prose-code:py-0.5 prose-code:before:content-[''] prose-code:after:content-[''] dark:prose-code:bg-gray-800">
-        <MDXRemote
-          source={article.content}
-          options={{
-            mdxOptions: {
-              remarkPlugins: [remarkGfm],
-              rehypePlugins: [
-                rehypeSlug,
-                [rehypeAutolinkHeadings, { behavior: 'wrap' }],
-                [rehypePrettyCode, { theme: 'github-dark' }],
-              ],
-            },
-          }}
-        />
+            <div className="prose prose-lg prose-gray max-w-none dark:prose-invert prose-headings:font-bold prose-headings:tracking-tight prose-a:text-science-600 prose-a:no-underline hover:prose-a:underline dark:prose-a:text-science-400 prose-code:rounded prose-code:bg-gray-100 prose-code:px-1 prose-code:py-0.5 prose-code:before:content-[''] prose-code:after:content-[''] dark:prose-code:bg-gray-800">
+              <MDXRemote
+                source={article.content}
+                options={{
+                  mdxOptions: {
+                    remarkPlugins: [remarkGfm],
+                    rehypePlugins: [
+                      rehypeSlug,
+                      [rehypeAutolinkHeadings, { behavior: 'wrap' }],
+                      [rehypePrettyCode, { theme: 'github-dark' }],
+                    ],
+                  },
+                }}
+              />
+            </div>
+
+            <Separator className="my-12" />
+
+            <footer className="rounded-lg bg-gray-50 p-6 dark:bg-gray-800">
+              <p className="text-sm text-gray-600 dark:text-gray-400">
+                This article was generated by AI as part of Science at Digital Speed,
+                exploring how artificial intelligence is accelerating scientific discovery.
+              </p>
+            </footer>
+
+            <RelatedArticles currentArticle={article} allArticles={allArticles} />
+          </article>
+
+          <aside className="hidden lg:block">
+            <TableOfContents />
+          </aside>
+        </div>
       </div>
-
-      <Separator className="my-12" />
-
-      <footer className="rounded-lg bg-gray-50 p-6 dark:bg-gray-800">
-        <p className="text-sm text-gray-600 dark:text-gray-400">
-          This article was generated by AI as part of Science at Digital Speed,
-          exploring how artificial intelligence is accelerating scientific discovery.
-        </p>
-      </footer>
-    </article>
+    </>
   )
 }

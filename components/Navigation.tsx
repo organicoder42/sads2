@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { useState } from 'react'
 import { Menu, X } from 'lucide-react'
 import { ThemeToggle } from './theme-toggle'
+import Search from './Search'
 
 export default function Navigation() {
   const [isOpen, setIsOpen] = useState(false)
@@ -25,7 +26,7 @@ export default function Navigation() {
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden items-center gap-6 md:flex">
+          <div className="hidden items-center gap-4 md:flex">
             {links.map((link) => (
               <Link
                 key={link.href}
@@ -35,11 +36,13 @@ export default function Navigation() {
                 {link.label}
               </Link>
             ))}
+            <Search />
             <ThemeToggle />
           </div>
 
           {/* Mobile Menu Button */}
           <div className="flex items-center gap-2 md:hidden">
+            <Search />
             <ThemeToggle />
             <button
               onClick={() => setIsOpen(!isOpen)}

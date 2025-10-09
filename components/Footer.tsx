@@ -35,7 +35,7 @@ export default function Footer() {
               <a href="#" className="text-gray-600 hover:text-science-600 dark:text-gray-400" aria-label="GitHub">
                 <Github className="h-5 w-5" />
               </a>
-              <a href="#" className="text-gray-600 hover:text-science-600 dark:text-gray-400" aria-label="RSS Feed">
+              <a href="/feed.xml" className="text-gray-600 hover:text-science-600 dark:text-gray-400" aria-label="RSS Feed">
                 <Rss className="h-5 w-5" />
               </a>
             </div>
